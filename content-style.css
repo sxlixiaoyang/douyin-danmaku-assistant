@@ -1,0 +1,25 @@
+/* 抖音弹幕助手 - 内容脚本样式 */
+
+/* 弹幕高亮效果 */
+.douyin-assistant-highlight {
+  background: linear-gradient(90deg, rgba(255, 107, 107, 0.3), rgba(255, 145, 107, 0.3)) !important;
+  border-left: 3px solid #ff6b6b !important;
+  transition: all 0.3s ease !important;
+}
+
+.douyin-assistant-replied {
+  background: linear-gradient(90deg, rgba(78, 205, 196, 0.3), rgba(78, 205, 196, 0.1)) !important;
+  border-left: 3px solid #4ecdc4 !important;
+}
+
+/* AI回复标记 */
+.douyin-assistant-ai-tag {
+  display: inline-block;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white !important;
+  padding: 2px 8px !important;
+  border-radius: 10px !important;
+  font-size: 10px !important;
+  margin-left: 8px !important;
+  font-weight: 600 !important;
+}
